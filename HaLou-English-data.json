@@ -1,0 +1,1841 @@
+{
+  "version": 1,
+  "totalSentences": 201,
+  "courses": [
+    {
+      "name": "Daily English",
+      "level": "A1–A2",
+      "count": 50,
+      "items": [
+        {
+          "vietnamese": "Hôm nay bạn cảm thấy thế nào?",
+          "english": "How are you feeling today?",
+          "ipa": "/haʊ ɑːr juː ˈfiːlɪŋ təˈdeɪ/",
+          "grammarNote": "How + be + subject + V-ing: hỏi trạng thái hiện tại.",
+          "alternatives": [
+            "How are you today?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi sẽ quay lại vào tuần tới.",
+          "english": "I will come back next week.",
+          "ipa": "/aɪ wɪl kʌm bæk nekst wiːk/",
+          "grammarNote": "Will + động từ nguyên mẫu diễn tả tương lai.",
+          "alternatives": [
+            "I'll be back next week."
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể giúp tôi được không?",
+          "english": "Can you help me?",
+          "ipa": "/kæn juː help miː/",
+          "grammarNote": "Can you + V: lời nhờ vả.",
+          "alternatives": [
+            "Could you help me?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi vẫn chưa quyết định.",
+          "english": "I haven't decided yet.",
+          "ipa": "/aɪ ˈhævənt dɪˈsaɪdɪd jet/",
+          "grammarNote": "Hiện tại hoàn thành với yet.",
+          "alternatives": [
+            "I have not decided yet."
+          ]
+        },
+        {
+          "vietnamese": "Hẹn gặp lại bạn vào ngày mai.",
+          "english": "See you tomorrow.",
+          "ipa": "/siː juː təˈmɑːroʊ/",
+          "grammarNote": "Cách chào tạm biệt thông dụng.",
+          "alternatives": [
+            "I'll see you tomorrow."
+          ]
+        },
+        {
+          "vietnamese": "Tôi thường làm bữa sáng ở nhà.",
+          "english": "I usually make breakfast at home.",
+          "ipa": "",
+          "grammarNote": "Hiện tại đơn diễn tả thói quen.",
+          "alternatives": [
+            "I usually prepare breakfast at home."
+          ]
+        },
+        {
+          "vietnamese": "Tôi phải đi ngay bây giờ.",
+          "english": "I have to leave right now.",
+          "ipa": "",
+          "grammarNote": "Have to + V diễn tả việc cần làm.",
+          "alternatives": [
+            "I need to leave now."
+          ]
+        },
+        {
+          "vietnamese": "Tôi sẽ đến trong khoảng mười phút nữa.",
+          "english": "I will be there in about ten minutes.",
+          "ipa": "",
+          "grammarNote": "Will + V diễn tả tương lai.",
+          "alternatives": [
+            "I should be there in about ten minutes."
+          ]
+        },
+        {
+          "vietnamese": "Tôi đang trên đường đến chỗ bạn.",
+          "english": "I am on my way to your place.",
+          "ipa": "",
+          "grammarNote": "On my way: đang trên đường đến.",
+          "alternatives": [
+            "I’m on the way to your place."
+          ]
+        },
+        {
+          "vietnamese": "Cho tôi xin một phút nhé.",
+          "english": "Please give me a minute.",
+          "ipa": "",
+          "grammarNote": "Give someone a minute: xin ai chờ một chút.",
+          "alternatives": [
+            "Could you give me a minute?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi chưa nghe rõ câu đó.",
+          "english": "I didn’t catch that.",
+          "ipa": "",
+          "grammarNote": "Didn’t + động từ nguyên mẫu dùng trong quá khứ phủ định.",
+          "alternatives": [
+            "I didn’t hear that clearly."
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể nói lại được không?",
+          "english": "Could you say that again?",
+          "ipa": "",
+          "grammarNote": "Could you + V là cách nhờ lịch sự.",
+          "alternatives": [
+            "Can you repeat that?"
+          ]
+        },
+        {
+          "vietnamese": "Nghe có vẻ là một ý hay.",
+          "english": "That sounds like a good idea.",
+          "ipa": "",
+          "grammarNote": "Sound + like + cụm danh từ.",
+          "alternatives": [
+            "That seems like a good idea."
+          ]
+        },
+        {
+          "vietnamese": "Tôi đồng ý với bạn.",
+          "english": "I agree with you.",
+          "ipa": "",
+          "grammarNote": "Agree with someone: đồng ý với ai.",
+          "alternatives": [
+            "I’m with you on that."
+          ]
+        },
+        {
+          "vietnamese": "Tôi vẫn chưa chắc.",
+          "english": "I’m not sure yet.",
+          "ipa": "",
+          "grammarNote": "Yet thường dùng trong câu phủ định với nghĩa “vẫn chưa”.",
+          "alternatives": [
+            "I’m still not sure."
+          ]
+        },
+        {
+          "vietnamese": "Mình nói chuyện đó sau nhé.",
+          "english": "Let’s talk about it later.",
+          "ipa": "",
+          "grammarNote": "Let’s + V dùng để đề nghị cùng làm việc gì.",
+          "alternatives": [
+            "We can talk about it later."
+          ]
+        },
+        {
+          "vietnamese": "Tôi cần mua ít đồ ăn.",
+          "english": "I need to buy some groceries.",
+          "ipa": "",
+          "grammarNote": "Need to + V; groceries là thực phẩm cần mua.",
+          "alternatives": [
+            "I have to pick up some groceries."
+          ]
+        },
+        {
+          "vietnamese": "Cái này giá bao nhiêu?",
+          "english": "How much is this?",
+          "ipa": "",
+          "grammarNote": "How much...? dùng để hỏi giá hoặc lượng không đếm được.",
+          "alternatives": [
+            "How much does this cost?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi trả bằng thẻ được không?",
+          "english": "Can I pay by card?",
+          "ipa": "",
+          "grammarNote": "Can I + V dùng để hỏi xin phép.",
+          "alternatives": [
+            "Can I pay with a card?"
+          ]
+        },
+        {
+          "vietnamese": "Bạn có cỡ khác không?",
+          "english": "Do you have this in another size?",
+          "ipa": "",
+          "grammarNote": "Do you have...? dùng để hỏi cửa hàng có món hàng không.",
+          "alternatives": [
+            "Is this available in another size?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi đang tìm một quán cà phê yên tĩnh.",
+          "english": "I’m looking for a quiet café.",
+          "ipa": "",
+          "grammarNote": "Look for + danh từ: tìm kiếm.",
+          "alternatives": [
+            "I’m trying to find a quiet coffee shop."
+          ]
+        },
+        {
+          "vietnamese": "Xe buýt đang bị trễ.",
+          "english": "The bus is running late.",
+          "ipa": "",
+          "grammarNote": "Run late: bị trễ giờ.",
+          "alternatives": [
+            "The bus is delayed."
+          ]
+        },
+        {
+          "vietnamese": "Chiều nay có thể sẽ mưa.",
+          "english": "It might rain this afternoon.",
+          "ipa": "",
+          "grammarNote": "Might + V diễn tả khả năng có thể xảy ra.",
+          "alternatives": [
+            "It may rain this afternoon."
+          ]
+        },
+        {
+          "vietnamese": "Tôi quên mang ô rồi.",
+          "english": "I forgot to bring my umbrella.",
+          "ipa": "",
+          "grammarNote": "Forget to + V: quên làm việc cần làm.",
+          "alternatives": [
+            "I left my umbrella at home."
+          ]
+        },
+        {
+          "vietnamese": "Tôi thường thức dậy trước bảy giờ.",
+          "english": "I usually wake up before seven.",
+          "ipa": "",
+          "grammarNote": "Wake up: thức dậy; before + thời điểm.",
+          "alternatives": [
+            "I normally get up before seven."
+          ]
+        },
+        {
+          "vietnamese": "Tôi pha cà phê sau bữa sáng.",
+          "english": "I make coffee after breakfast.",
+          "ipa": "",
+          "grammarNote": "After + danh từ chỉ thời gian: sau khi/sau.",
+          "alternatives": [
+            "I have coffee after breakfast."
+          ]
+        },
+        {
+          "vietnamese": "Chị gái tôi sống gần đây.",
+          "english": "My sister lives nearby.",
+          "ipa": "",
+          "grammarNote": "Ngôi thứ ba số ít ở hiện tại đơn thêm -s cho động từ.",
+          "alternatives": [
+            "My older sister lives close by."
+          ]
+        },
+        {
+          "vietnamese": "Tối nay chúng tôi ăn tối cùng nhau.",
+          "english": "We’re having dinner together tonight.",
+          "ipa": "",
+          "grammarNote": "Hiện tại tiếp diễn có thể diễn tả kế hoạch đã định.",
+          "alternatives": [
+            "We’re eating dinner together tonight."
+          ]
+        },
+        {
+          "vietnamese": "Sáng nay tôi bận suốt.",
+          "english": "I’ve been busy all morning.",
+          "ipa": "",
+          "grammarNote": "Hiện tại hoàn thành diễn tả trạng thái kéo dài đến hiện tại.",
+          "alternatives": [
+            "I have been busy the whole morning."
+          ]
+        },
+        {
+          "vietnamese": "Tôi cần nghỉ giải lao một chút.",
+          "english": "I need to take a short break.",
+          "ipa": "",
+          "grammarNote": "Take a break: nghỉ giải lao.",
+          "alternatives": [
+            "I need a quick break."
+          ]
+        },
+        {
+          "vietnamese": "Pin điện thoại của tôi sắp hết rồi.",
+          "english": "My phone battery is almost dead.",
+          "ipa": "",
+          "grammarNote": "Almost + tính từ diễn tả sắp đạt đến trạng thái nào đó.",
+          "alternatives": [
+            "My phone is almost out of battery."
+          ]
+        },
+        {
+          "vietnamese": "Bạn gửi địa chỉ cho tôi được không?",
+          "english": "Could you send me the address?",
+          "ipa": "",
+          "grammarNote": "Send someone something: gửi cho ai vật gì.",
+          "alternatives": [
+            "Can you send me the address?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi sẽ gọi bạn khi đến nơi.",
+          "english": "I’ll call you when I arrive.",
+          "ipa": "",
+          "grammarNote": "Mệnh đề thời gian với when dùng hiện tại đơn dù nói về tương lai.",
+          "alternatives": [
+            "I’ll call you when I get there."
+          ]
+        },
+        {
+          "vietnamese": "Tôi bị đau đầu.",
+          "english": "I have a headache.",
+          "ipa": "",
+          "grammarNote": "Have a headache: bị đau đầu.",
+          "alternatives": [
+            "My head hurts."
+          ]
+        },
+        {
+          "vietnamese": "Bây giờ tôi thấy khỏe hơn nhiều rồi.",
+          "english": "I feel much better now.",
+          "ipa": "",
+          "grammarNote": "Much + so sánh hơn để nhấn mạnh mức độ.",
+          "alternatives": [
+            "I’m feeling a lot better now."
+          ]
+        },
+        {
+          "vietnamese": "Bạn vặn nhỏ nhạc giúp tôi nhé.",
+          "english": "Please turn down the music.",
+          "ipa": "",
+          "grammarNote": "Turn down: vặn nhỏ âm lượng.",
+          "alternatives": [
+            "Could you lower the music?"
+          ]
+        },
+        {
+          "vietnamese": "Căn phòng hơi lạnh.",
+          "english": "The room is a little cold.",
+          "ipa": "",
+          "grammarNote": "A little + tính từ: hơi, một chút.",
+          "alternatives": [
+            "It’s a bit cold in the room."
+          ]
+        },
+        {
+          "vietnamese": "Bạn mở cửa sổ được không?",
+          "english": "Can you open the window?",
+          "ipa": "",
+          "grammarNote": "Can you + V dùng để nhờ ai làm gì.",
+          "alternatives": [
+            "Could you open the window?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi để quên chìa khóa trên bàn.",
+          "english": "I left my keys on the table.",
+          "ipa": "",
+          "grammarNote": "Leave something somewhere: để vật gì ở đâu.",
+          "alternatives": [
+            "My keys are on the table."
+          ]
+        },
+        {
+          "vietnamese": "Tôi chưa từng thử món này.",
+          "english": "I’ve never tried this dish before.",
+          "ipa": "",
+          "grammarNote": "Hiện tại hoàn thành với never nói về trải nghiệm.",
+          "alternatives": [
+            "I have never had this dish before."
+          ]
+        },
+        {
+          "vietnamese": "Món này ngọt hơn tôi nghĩ.",
+          "english": "It tastes sweeter than I expected.",
+          "ipa": "",
+          "grammarNote": "So sánh hơn: tính từ ngắn + -er + than.",
+          "alternatives": [
+            "It’s sweeter than I thought."
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta nên đi trong mười phút nữa.",
+          "english": "We should leave in ten minutes.",
+          "ipa": "",
+          "grammarNote": "Should + V dùng để đưa ra lời khuyên hoặc đề xuất.",
+          "alternatives": [
+            "We’d better leave in ten minutes."
+          ]
+        },
+        {
+          "vietnamese": "Hôm nay tôi không có đủ thời gian.",
+          "english": "I don’t have enough time today.",
+          "ipa": "",
+          "grammarNote": "Enough + danh từ: đủ thứ gì.",
+          "alternatives": [
+            "I haven’t got enough time today."
+          ]
+        },
+        {
+          "vietnamese": "Sáng thứ Bảy tôi rảnh.",
+          "english": "I’m free on Saturday morning.",
+          "ipa": "",
+          "grammarNote": "On + ngày hoặc buổi gắn với ngày cụ thể.",
+          "alternatives": [
+            "I’m available on Saturday morning."
+          ]
+        },
+        {
+          "vietnamese": "Cửa hàng đóng cửa lúc mấy giờ?",
+          "english": "What time does the store close?",
+          "ipa": "",
+          "grammarNote": "Câu hỏi hiện tại đơn dùng does + chủ ngữ + V nguyên mẫu.",
+          "alternatives": [
+            "When does the store close?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi đi làm bằng tàu.",
+          "english": "I take the train to work.",
+          "ipa": "",
+          "grammarNote": "Take the train: đi bằng tàu; to work chỉ đích đến.",
+          "alternatives": [
+            "I commute to work by train."
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta cần lên kế hoạch cho cuối tuần.",
+          "english": "We need to plan the weekend.",
+          "ipa": "",
+          "grammarNote": "Need to + V; plan something: lên kế hoạch cho việc gì.",
+          "alternatives": [
+            "We should plan our weekend."
+          ]
+        },
+        {
+          "vietnamese": "Tôi phải hoàn thành báo cáo này.",
+          "english": "I have to finish this report.",
+          "ipa": "",
+          "grammarNote": "Have to + V diễn tả nghĩa vụ hoặc việc cần thiết.",
+          "alternatives": [
+            "I need to finish this report."
+          ]
+        },
+        {
+          "vietnamese": "Xin lỗi tôi đến muộn, đường đông quá.",
+          "english": "Sorry I’m late; traffic was heavy.",
+          "ipa": "",
+          "grammarNote": "Quá khứ đơn mô tả tình trạng giao thông đã xảy ra.",
+          "alternatives": [
+            "I’m sorry I’m late. There was a lot of traffic."
+          ]
+        },
+        {
+          "vietnamese": "Cảm ơn bạn đã báo cho tôi biết.",
+          "english": "Thanks for letting me know.",
+          "ipa": "",
+          "grammarNote": "Thanks for + danh từ/V-ing để cảm ơn về việc gì.",
+          "alternatives": [
+            "Thank you for telling me."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yoga English",
+      "level": "A2–B1",
+      "count": 50,
+      "items": [
+        {
+          "vietnamese": "Tôi không thể giữ tư thế này lâu hơn.",
+          "english": "I can't hold this pose any longer.",
+          "ipa": "/aɪ kænt hoʊld ðɪs poʊz ˈeni ˈlɔːŋɡər/",
+          "grammarNote": "Sau can/can’t, động từ chính ở dạng nguyên mẫu. Hold a pose: giữ tư thế.",
+          "alternatives": [
+            "I cannot hold this pose any longer."
+          ]
+        },
+        {
+          "vietnamese": "Thầy có thể chỉnh tư thế cho tôi không?",
+          "english": "Can you correct my posture?",
+          "ipa": "/kæn juː kəˈrekt maɪ ˈpɑːstʃər/",
+          "grammarNote": "Can you + V: lời nhờ vả lịch sự.",
+          "alternatives": [
+            "Could you adjust my pose?",
+            "Can you adjust my posture?"
+          ]
+        },
+        {
+          "vietnamese": "Hôm nay cơ thể tôi hơi cứng.",
+          "english": "My body is a little stiff today.",
+          "ipa": "/maɪ ˈbɑːdi ɪz ə ˈlɪtl stɪf təˈdeɪ/",
+          "grammarNote": "Stiff là tính từ, nghĩa là cứng hoặc thiếu linh hoạt.",
+          "alternatives": [
+            "I feel a little stiff today."
+          ]
+        },
+        {
+          "vietnamese": "Tôi sẽ nghỉ vài buổi tập trong tuần tới.",
+          "english": "I will miss a few classes next week.",
+          "ipa": "/aɪ wɪl mɪs ə fjuː ˈklæsɪz nekst wiːk/",
+          "grammarNote": "Will + V nguyên mẫu; miss a class: vắng một buổi học.",
+          "alternatives": [
+            "I'll miss a few classes next week."
+          ]
+        },
+        {
+          "vietnamese": "Tôi cần tập trung vào hơi thở.",
+          "english": "I need to focus on my breathing.",
+          "ipa": "/aɪ niːd tə ˈfoʊkəs ɑːn maɪ ˈbriːðɪŋ/",
+          "grammarNote": "Focus on + danh từ hoặc V-ing.",
+          "alternatives": [
+            "I need to concentrate on my breathing."
+          ]
+        },
+        {
+          "vietnamese": "Hít vào bằng mũi thật chậm.",
+          "english": "Inhale slowly through your nose.",
+          "ipa": "",
+          "grammarNote": "Câu mệnh lệnh dùng động từ nguyên mẫu ở đầu câu.",
+          "alternatives": [
+            "Breathe in slowly through your nose."
+          ]
+        },
+        {
+          "vietnamese": "Thở ra và thả lỏng vai.",
+          "english": "Exhale and relax your shoulders.",
+          "ipa": "",
+          "grammarNote": "Hai động từ mệnh lệnh có thể nối bằng and.",
+          "alternatives": [
+            "Breathe out and release your shoulders."
+          ]
+        },
+        {
+          "vietnamese": "Giữ cột sống thẳng.",
+          "english": "Keep your spine straight.",
+          "ipa": "",
+          "grammarNote": "Keep + tân ngữ + tính từ diễn tả giữ nguyên trạng thái.",
+          "alternatives": [
+            "Keep your back straight."
+          ]
+        },
+        {
+          "vietnamese": "Đừng khóa đầu gối.",
+          "english": "Don’t lock your knees.",
+          "ipa": "",
+          "grammarNote": "Don’t + V dùng trong câu mệnh lệnh phủ định.",
+          "alternatives": [
+            "Avoid locking your knees."
+          ]
+        },
+        {
+          "vietnamese": "Ấn bàn chân xuống thảm.",
+          "english": "Press your feet into the mat.",
+          "ipa": "",
+          "grammarNote": "Press something into something: ấn vật gì xuống/bên trong vật khác.",
+          "alternatives": [
+            "Ground your feet into the mat."
+          ]
+        },
+        {
+          "vietnamese": "Duỗi hai cánh tay qua đầu.",
+          "english": "Reach both arms overhead.",
+          "ipa": "",
+          "grammarNote": "Both + danh từ số nhiều: cả hai.",
+          "alternatives": [
+            "Stretch both arms above your head."
+          ]
+        },
+        {
+          "vietnamese": "Hãy giữ tư thế này trong năm nhịp thở.",
+          "english": "Hold this pose for five breaths.",
+          "ipa": "",
+          "grammarNote": "For + khoảng thời gian hoặc số lượng nhịp.",
+          "alternatives": [
+            "Stay in this pose for five breaths."
+          ]
+        },
+        {
+          "vietnamese": "Chuyển trọng lượng sang chân trái.",
+          "english": "Shift your weight onto your left foot.",
+          "ipa": "",
+          "grammarNote": "Shift something onto something: chuyển trọng lượng sang.",
+          "alternatives": [
+            "Move your weight onto your left leg."
+          ]
+        },
+        {
+          "vietnamese": "Nhìn về phía trước để giữ thăng bằng.",
+          "english": "Look forward to keep your balance.",
+          "ipa": "",
+          "grammarNote": "To + V có thể nêu mục đích.",
+          "alternatives": [
+            "Focus your gaze forward to stay balanced."
+          ]
+        },
+        {
+          "vietnamese": "Nếu thấy đau, hãy dừng lại.",
+          "english": "If you feel pain, stop.",
+          "ipa": "",
+          "grammarNote": "If + hiện tại đơn, theo sau bởi mệnh lệnh.",
+          "alternatives": [
+            "Stop if you feel any pain."
+          ]
+        },
+        {
+          "vietnamese": "Hãy dùng gạch tập nếu bạn cần hỗ trợ.",
+          "english": "Use a block if you need support.",
+          "ipa": "",
+          "grammarNote": "If + hiện tại đơn nêu điều kiện có thể xảy ra.",
+          "alternatives": [
+            "You can use a block for support."
+          ]
+        },
+        {
+          "vietnamese": "Giữ hông vuông về phía trước.",
+          "english": "Keep your hips square to the front.",
+          "ipa": "",
+          "grammarNote": "Keep + tân ngữ + tính từ.",
+          "alternatives": [
+            "Face your hips forward."
+          ]
+        },
+        {
+          "vietnamese": "Thả lỏng hàm và cơ mặt.",
+          "english": "Relax your jaw and facial muscles.",
+          "ipa": "",
+          "grammarNote": "Relax + tân ngữ: thả lỏng bộ phận nào.",
+          "alternatives": [
+            "Soften your jaw and face."
+          ]
+        },
+        {
+          "vietnamese": "Đừng nín thở.",
+          "english": "Don’t hold your breath.",
+          "ipa": "",
+          "grammarNote": "Hold your breath: nín thở.",
+          "alternatives": [
+            "Keep breathing steadily."
+          ]
+        },
+        {
+          "vietnamese": "Hít vào khi nâng cánh tay lên.",
+          "english": "Inhale as you lift your arms.",
+          "ipa": "",
+          "grammarNote": "As + hiện tại đơn: khi/trong lúc một việc diễn ra.",
+          "alternatives": [
+            "Breathe in while lifting your arms."
+          ]
+        },
+        {
+          "vietnamese": "Thở ra khi gập người về phía trước.",
+          "english": "Exhale as you fold forward.",
+          "ipa": "",
+          "grammarNote": "Fold forward: gập người về phía trước.",
+          "alternatives": [
+            "Breathe out as you bend forward."
+          ]
+        },
+        {
+          "vietnamese": "Đầu gối phải nằm trên mắt cá chân.",
+          "english": "Your knee should be over your ankle.",
+          "ipa": "",
+          "grammarNote": "Should + be diễn tả vị trí hoặc điều nên làm.",
+          "alternatives": [
+            "Keep your knee aligned above your ankle."
+          ]
+        },
+        {
+          "vietnamese": "Đặt hai bàn tay dưới vai.",
+          "english": "Place your hands beneath your shoulders.",
+          "ipa": "",
+          "grammarNote": "Câu mệnh lệnh; beneath nghĩa là bên dưới.",
+          "alternatives": [
+            "Put your hands under your shoulders."
+          ]
+        },
+        {
+          "vietnamese": "Bước chân phải lên phía trước.",
+          "english": "Step your right foot forward.",
+          "ipa": "",
+          "grammarNote": "Step + bộ phận cơ thể + hướng.",
+          "alternatives": [
+            "Bring your right foot forward."
+          ]
+        },
+        {
+          "vietnamese": "Từ từ hạ đầu gối xuống sàn.",
+          "english": "Slowly lower your knee to the floor.",
+          "ipa": "",
+          "grammarNote": "Lower + tân ngữ + to + nơi chốn.",
+          "alternatives": [
+            "Bring your knee gently down to the mat."
+          ]
+        },
+        {
+          "vietnamese": "Cảm nhận hai bàn chân chạm đất.",
+          "english": "Feel your feet on the ground.",
+          "ipa": "",
+          "grammarNote": "Feel + tân ngữ + cụm giới từ diễn tả cảm nhận.",
+          "alternatives": [
+            "Notice the soles of your feet on the floor."
+          ]
+        },
+        {
+          "vietnamese": "Hãy tưởng tượng đỉnh đầu vươn lên cao.",
+          "english": "Imagine the crown of your head reaching upward.",
+          "ipa": "",
+          "grammarNote": "Imagine + V-ing/danh từ: tưởng tượng việc gì.",
+          "alternatives": [
+            "Picture the top of your head lifting up."
+          ]
+        },
+        {
+          "vietnamese": "Xoay ngực sang bên phải.",
+          "english": "Rotate your chest to the right.",
+          "ipa": "",
+          "grammarNote": "Rotate something to/toward a direction.",
+          "alternatives": [
+            "Turn your chest toward the right."
+          ]
+        },
+        {
+          "vietnamese": "Giữ cổ thẳng hàng với cột sống.",
+          "english": "Keep your neck in line with your spine.",
+          "ipa": "",
+          "grammarNote": "In line with: thẳng hàng với.",
+          "alternatives": [
+            "Align your neck with your spine."
+          ]
+        },
+        {
+          "vietnamese": "Mở rộng ngực và kéo bả vai xuống.",
+          "english": "Broaden your chest and draw your shoulder blades down.",
+          "ipa": "",
+          "grammarNote": "Draw something down/back là kéo một bộ phận về hướng đó.",
+          "alternatives": [
+            "Open your chest and lower your shoulder blades."
+          ]
+        },
+        {
+          "vietnamese": "Hãy bước rộng hơn nếu cần.",
+          "english": "Take a wider stance if you need to.",
+          "ipa": "",
+          "grammarNote": "If + hiện tại đơn nêu điều kiện.",
+          "alternatives": [
+            "Step your feet farther apart if needed."
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể nghỉ ở tư thế em bé.",
+          "english": "You can rest in child’s pose.",
+          "ipa": "",
+          "grammarNote": "Can + V diễn tả khả năng hoặc lựa chọn.",
+          "alternatives": [
+            "Feel free to rest in child’s pose."
+          ]
+        },
+        {
+          "vietnamese": "Tư thế này có thể khiến cổ tay chịu nhiều áp lực.",
+          "english": "This pose can put a lot of pressure on your wrists.",
+          "ipa": "",
+          "grammarNote": "Put pressure on: tạo áp lực lên.",
+          "alternatives": [
+            "This posture may strain your wrists."
+          ]
+        },
+        {
+          "vietnamese": "Hãy dùng ghế để hỗ trợ thăng bằng.",
+          "english": "Use a chair to support your balance.",
+          "ipa": "",
+          "grammarNote": "To + V chỉ mục đích sử dụng.",
+          "alternatives": [
+            "A chair can help you stay balanced."
+          ]
+        },
+        {
+          "vietnamese": "Di chuyển vào tư thế trong giới hạn thoải mái.",
+          "english": "Move into the pose within a comfortable range.",
+          "ipa": "",
+          "grammarNote": "Within a range: trong một phạm vi nhất định.",
+          "alternatives": [
+            "Only go as far as feels comfortable."
+          ]
+        },
+        {
+          "vietnamese": "Không cần ép cơ thể đi xa hơn.",
+          "english": "You don’t need to push your body any further.",
+          "ipa": "",
+          "grammarNote": "Need to + V; any further nhấn mạnh không cần tiến xa hơn.",
+          "alternatives": [
+            "There’s no need to force the stretch."
+          ]
+        },
+        {
+          "vietnamese": "Giữ hơi thở đều trong suốt tư thế.",
+          "english": "Keep your breathing steady throughout the pose.",
+          "ipa": "",
+          "grammarNote": "Throughout + danh từ: xuyên suốt khoảng thời gian.",
+          "alternatives": [
+            "Breathe steadily for the whole pose."
+          ]
+        },
+        {
+          "vietnamese": "Nếu chóng mặt, hãy ngồi xuống.",
+          "english": "If you feel dizzy, sit down.",
+          "ipa": "",
+          "grammarNote": "If + hiện tại đơn, theo sau bởi mệnh lệnh.",
+          "alternatives": [
+            "Sit down if you feel light-headed."
+          ]
+        },
+        {
+          "vietnamese": "Hãy báo với giáo viên nếu bạn đang bị chấn thương.",
+          "english": "Tell the teacher if you have an injury.",
+          "ipa": "",
+          "grammarNote": "Tell someone something; if nêu điều kiện.",
+          "alternatives": [
+            "Let the instructor know about any injury."
+          ]
+        },
+        {
+          "vietnamese": "Tôi có thể dùng biến thể nhẹ hơn không?",
+          "english": "Can I try an easier variation?",
+          "ipa": "",
+          "grammarNote": "Can I + V hỏi xin phép; variation là biến thể.",
+          "alternatives": [
+            "Could I do a gentler version?"
+          ]
+        },
+        {
+          "vietnamese": "Vai trái của tôi hơi căng.",
+          "english": "My left shoulder feels a little tight.",
+          "ipa": "",
+          "grammarNote": "Feel + tính từ mô tả cảm giác cơ thể.",
+          "alternatives": [
+            "I feel some tightness in my left shoulder."
+          ]
+        },
+        {
+          "vietnamese": "Tôi muốn tập trung vào phần hông.",
+          "english": "I’d like to focus on my hips.",
+          "ipa": "",
+          "grammarNote": "Would like to + V diễn tả mong muốn lịch sự.",
+          "alternatives": [
+            "I want to work on my hip flexibility."
+          ]
+        },
+        {
+          "vietnamese": "Tư thế này kéo giãn mặt sau của chân.",
+          "english": "This pose stretches the backs of your legs.",
+          "ipa": "",
+          "grammarNote": "Hiện tại đơn diễn tả tác dụng chung.",
+          "alternatives": [
+            "This posture lengthens your hamstrings."
+          ]
+        },
+        {
+          "vietnamese": "Hãy giữ gót chân sau trên thảm.",
+          "english": "Keep your back heel on the mat.",
+          "ipa": "",
+          "grammarNote": "Keep + tân ngữ + cụm giới từ.",
+          "alternatives": [
+            "Ground your rear heel on the mat."
+          ]
+        },
+        {
+          "vietnamese": "Duỗi dài phần lưng khi gập người.",
+          "english": "Lengthen your spine as you fold forward.",
+          "ipa": "",
+          "grammarNote": "As diễn tả hai hành động xảy ra đồng thời.",
+          "alternatives": [
+            "Create length through your back as you bend forward."
+          ]
+        },
+        {
+          "vietnamese": "Đưa khuỷu tay về phía sau.",
+          "english": "Draw your elbows back.",
+          "ipa": "",
+          "grammarNote": "Draw + tân ngữ + hướng.",
+          "alternatives": [
+            "Pull your elbows gently behind you."
+          ]
+        },
+        {
+          "vietnamese": "Hãy để trọng lực giúp bạn thư giãn.",
+          "english": "Let gravity help you relax.",
+          "ipa": "",
+          "grammarNote": "Let + tân ngữ + V nguyên mẫu.",
+          "alternatives": [
+            "Allow gravity to soften the stretch."
+          ]
+        },
+        {
+          "vietnamese": "Bạn đang làm rất tốt, cứ tiếp tục nhé.",
+          "english": "You’re doing great; keep going.",
+          "ipa": "",
+          "grammarNote": "Keep + V-ing: tiếp tục làm việc gì.",
+          "alternatives": [
+            "You’re doing well. Stay with it."
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta sẽ đổi bên sau ba nhịp thở.",
+          "english": "We’ll switch sides after three breaths.",
+          "ipa": "",
+          "grammarNote": "Will + V; after + khoảng thời gian/sự kiện.",
+          "alternatives": [
+            "We’ll change sides in three breaths."
+          ]
+        },
+        {
+          "vietnamese": "Kết thúc buổi tập bằng vài phút thư giãn.",
+          "english": "Finish the practice with a few minutes of relaxation.",
+          "ipa": "",
+          "grammarNote": "Finish + tân ngữ + with + hoạt động.",
+          "alternatives": [
+            "End your session with a few minutes of rest."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Business English",
+      "level": "B1–B2",
+      "count": 51,
+      "items": [
+        {
+          "vietnamese": "Chúng tôi cần kiểm tra tồn kho của nhà phân phối.",
+          "english": "We need to check the distributor's inventory.",
+          "ipa": "/wiː niːd tə tʃek ðə dɪˈstrɪbjətərz ˈɪnvəntɔːri/",
+          "grammarNote": "Need to + V. Distributor: nhà phân phối; inventory: tồn kho.",
+          "alternatives": [
+            "We need to check the distributor's stock."
+          ]
+        },
+        {
+          "vietnamese": "Doanh số bán ra đã tăng trong tháng này.",
+          "english": "Sell-out has increased this month.",
+          "ipa": "/sel aʊt hæz ɪnˈkriːst ðɪs mʌnθ/",
+          "grammarNote": "Hiện tại hoàn thành diễn tả kết quả trong khoảng thời gian chưa kết thúc.",
+          "alternatives": [
+            "Sell-out sales have increased this month."
+          ]
+        },
+        {
+          "vietnamese": "Đại lý đang yêu cầu mức giá tốt hơn.",
+          "english": "The dealer is asking for a better price.",
+          "ipa": "/ðə ˈdiːlər ɪz ˈæskɪŋ fər ə ˈbetər praɪs/",
+          "grammarNote": "Hiện tại tiếp diễn; ask for: yêu cầu.",
+          "alternatives": [
+            "The dealer is requesting a better price."
+          ]
+        },
+        {
+          "vietnamese": "Chúng tôi cần mở rộng kênh phân phối.",
+          "english": "We need to expand our distribution channels.",
+          "ipa": "/wiː niːd tə ɪkˈspænd aʊər ˌdɪstrɪˈbjuːʃən ˈtʃænəlz/",
+          "grammarNote": "Need to + V; distribution channels: kênh phân phối.",
+          "alternatives": []
+        },
+        {
+          "vietnamese": "Tôi sẽ gửi báo cáo bán hàng vào thứ Sáu.",
+          "english": "I will send the sales report on Friday.",
+          "ipa": "/aɪ wɪl send ðə seɪlz rɪˈpɔːrt ɑːn ˈfraɪdeɪ/",
+          "grammarNote": "On + ngày trong tuần.",
+          "alternatives": [
+            "I'll send the sales report on Friday."
+          ]
+        },
+        {
+          "vietnamese": "Doanh thu tháng này cao hơn tháng trước.",
+          "english": "Revenue is higher this month than last month.",
+          "ipa": "",
+          "grammarNote": "So sánh hơn: higher than.",
+          "alternatives": [
+            "Revenue has increased compared with last month."
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta đang đạt 95 phần trăm mục tiêu quý.",
+          "english": "We’re at 95 percent of our quarterly target.",
+          "ipa": "",
+          "grammarNote": "Be at + con số diễn tả mức hiện tại.",
+          "alternatives": [
+            "We have reached 95 percent of our quarterly goal."
+          ]
+        },
+        {
+          "vietnamese": "Nhà phân phối cần bổ sung hàng trước cuối tháng.",
+          "english": "The distributor needs to replenish stock before the end of the month.",
+          "ipa": "",
+          "grammarNote": "Need(s) to + V; replenish stock: bổ sung tồn kho.",
+          "alternatives": [
+            "The distributor needs to restock before month-end."
+          ]
+        },
+        {
+          "vietnamese": "Tồn kho hiện đủ dùng trong sáu tuần.",
+          "english": "Current inventory will last for six weeks.",
+          "ipa": "",
+          "grammarNote": "Last for + khoảng thời gian: đủ dùng trong bao lâu.",
+          "alternatives": [
+            "We have six weeks of inventory on hand."
+          ]
+        },
+        {
+          "vietnamese": "Đơn hàng này vẫn đang chờ xác nhận.",
+          "english": "This order is still pending confirmation.",
+          "ipa": "",
+          "grammarNote": "Pending + danh từ: đang chờ việc gì.",
+          "alternatives": [
+            "We’re still waiting for confirmation on this order."
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể chia sẻ dự báo bán hàng mới nhất không?",
+          "english": "Could you share the latest sales forecast?",
+          "ipa": "",
+          "grammarNote": "Could you + V là yêu cầu lịch sự.",
+          "alternatives": [
+            "Could you send over the latest sales projection?"
+          ]
+        },
+        {
+          "vietnamese": "Doanh số bán ra tăng mạnh trong tuần qua.",
+          "english": "Sell-out increased sharply last week.",
+          "ipa": "",
+          "grammarNote": "Quá khứ đơn dùng với khoảng thời gian đã kết thúc.",
+          "alternatives": [
+            "Sell-out rose significantly last week."
+          ]
+        },
+        {
+          "vietnamese": "Lượng hàng bán vào vẫn thấp hơn kế hoạch.",
+          "english": "Sell-in is still below plan.",
+          "ipa": "",
+          "grammarNote": "Below plan: thấp hơn kế hoạch.",
+          "alternatives": [
+            "Sell-in remains under target."
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta cần cải thiện độ phủ tại các cửa hàng trọng điểm.",
+          "english": "We need to improve coverage in key accounts.",
+          "ipa": "",
+          "grammarNote": "Need to + V; coverage: độ phủ.",
+          "alternatives": [
+            "We need to increase distribution in key accounts."
+          ]
+        },
+        {
+          "vietnamese": "Đại lý yêu cầu thêm hỗ trợ quảng bá.",
+          "english": "The dealer is asking for additional marketing support.",
+          "ipa": "",
+          "grammarNote": "Ask for + danh từ: yêu cầu điều gì.",
+          "alternatives": [
+            "The dealer has requested more promotional support."
+          ]
+        },
+        {
+          "vietnamese": "Mức giá này chưa bao gồm thuế giá trị gia tăng.",
+          "english": "This price does not include value-added tax.",
+          "ipa": "",
+          "grammarNote": "Hiện tại đơn phủ định dùng does not + V nguyên mẫu.",
+          "alternatives": [
+            "VAT is not included in this price."
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta cần xem lại biên lợi nhuận trước khi duyệt.",
+          "english": "We need to review the margin before approving it.",
+          "ipa": "",
+          "grammarNote": "Before + V-ing diễn tả việc xảy ra trước hành động khác.",
+          "alternatives": [
+            "Let’s check the margin before we approve it."
+          ]
+        },
+        {
+          "vietnamese": "Nhà cung cấp xác nhận ngày giao hàng mới.",
+          "english": "The supplier confirmed the revised delivery date.",
+          "ipa": "",
+          "grammarNote": "Quá khứ đơn: confirmed.",
+          "alternatives": [
+            "The vendor has confirmed the updated delivery date."
+          ]
+        },
+        {
+          "vietnamese": "Lô hàng dự kiến đến vào thứ Năm.",
+          "english": "The shipment is expected to arrive on Thursday.",
+          "ipa": "",
+          "grammarNote": "Be expected to + V diễn tả điều được dự kiến.",
+          "alternatives": [
+            "The shipment should arrive on Thursday."
+          ]
+        },
+        {
+          "vietnamese": "Một số mặt hàng đang hết hàng.",
+          "english": "Several items are currently out of stock.",
+          "ipa": "",
+          "grammarNote": "Out of stock: hết hàng.",
+          "alternatives": [
+            "A few products are unavailable right now."
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta có thể chuyển hàng từ kho khác không?",
+          "english": "Can we transfer the stock from another warehouse?",
+          "ipa": "",
+          "grammarNote": "Can we + V đề xuất hoặc hỏi khả năng.",
+          "alternatives": [
+            "Could we move inventory from another warehouse?"
+          ]
+        },
+        {
+          "vietnamese": "Chi phí vận chuyển đã tăng kể từ tháng Một.",
+          "english": "Shipping costs have increased since January.",
+          "ipa": "",
+          "grammarNote": "Hiện tại hoàn thành với since + mốc thời gian.",
+          "alternatives": [
+            "Freight costs have gone up since January."
+          ]
+        },
+        {
+          "vietnamese": "Xin vui lòng cập nhật bảng giá cho quý tới.",
+          "english": "Please update the price list for next quarter.",
+          "ipa": "",
+          "grammarNote": "Câu mệnh lệnh lịch sự dùng please + V.",
+          "alternatives": [
+            "Could you revise the pricing sheet for next quarter?"
+          ]
+        },
+        {
+          "vietnamese": "Khách hàng đang so sánh hai mẫu sản phẩm.",
+          "english": "The customer is comparing the two product models.",
+          "ipa": "",
+          "grammarNote": "Hiện tại tiếp diễn cho hành động đang xảy ra.",
+          "alternatives": [
+            "The client is evaluating both product models."
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta nên ưu tiên các khách hàng chiến lược.",
+          "english": "We should prioritize strategic accounts.",
+          "ipa": "",
+          "grammarNote": "Should + V đưa ra đề xuất.",
+          "alternatives": [
+            "Strategic customers should be our priority."
+          ]
+        },
+        {
+          "vietnamese": "Cuộc họp được dời sang ba giờ chiều.",
+          "english": "The meeting has been moved to 3 p.m.",
+          "ipa": "",
+          "grammarNote": "Hiện tại hoàn thành bị động cho thay đổi mới.",
+          "alternatives": [
+            "The meeting was rescheduled for 3 p.m."
+          ]
+        },
+        {
+          "vietnamese": "Tôi sẽ gửi biên bản họp sau buổi trao đổi.",
+          "english": "I’ll send the meeting minutes after the discussion.",
+          "ipa": "",
+          "grammarNote": "Will + V diễn tả việc sẽ làm sau đó.",
+          "alternatives": [
+            "I’ll share the minutes after our meeting."
+          ]
+        },
+        {
+          "vietnamese": "Hãy gửi cho tôi số liệu bán hàng theo từng khu vực.",
+          "english": "Please send me the sales figures by region.",
+          "ipa": "",
+          "grammarNote": "By region: phân chia theo khu vực.",
+          "alternatives": [
+            "Could you break down sales by region?"
+          ]
+        },
+        {
+          "vietnamese": "Mức tăng trưởng chủ yếu đến từ kênh trực tuyến.",
+          "english": "Most of the growth came from the online channel.",
+          "ipa": "",
+          "grammarNote": "Quá khứ đơn mô tả nguồn gốc của kết quả đã ghi nhận.",
+          "alternatives": [
+            "The online channel drove most of the growth."
+          ]
+        },
+        {
+          "vietnamese": "Tỷ lệ chuyển đổi giảm nhẹ trong tuần này.",
+          "english": "The conversion rate dipped slightly this week.",
+          "ipa": "",
+          "grammarNote": "Trạng từ slightly bổ nghĩa cho động từ dipped.",
+          "alternatives": [
+            "We saw a small decline in the conversion rate this week."
+          ]
+        },
+        {
+          "vietnamese": "Chiến dịch sẽ bắt đầu sau khi hàng đến kho.",
+          "english": "The campaign will start once the stock arrives.",
+          "ipa": "",
+          "grammarNote": "Mệnh đề thời gian với once dùng hiện tại đơn.",
+          "alternatives": [
+            "We’ll launch the campaign when the products arrive."
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta cần thống nhất thông điệp với đội ngũ bán hàng.",
+          "english": "We need to align the messaging with the sales team.",
+          "ipa": "",
+          "grammarNote": "Align something with: thống nhất/căn chỉnh với.",
+          "alternatives": [
+            "Let’s coordinate the message with the sales team."
+          ]
+        },
+        {
+          "vietnamese": "Mục tiêu này có thể đạt được nếu chúng ta bắt đầu sớm.",
+          "english": "This target is achievable if we start early.",
+          "ipa": "",
+          "grammarNote": "If + hiện tại đơn trong mệnh đề điều kiện loại một.",
+          "alternatives": [
+            "We can reach this target by starting early."
+          ]
+        },
+        {
+          "vietnamese": "Vui lòng kiểm tra mã sản phẩm trước khi tạo đơn.",
+          "english": "Please check the product code before placing the order.",
+          "ipa": "",
+          "grammarNote": "Before + V-ing chỉ hành động xảy ra trước.",
+          "alternatives": [
+            "Verify the SKU before you submit the order."
+          ]
+        },
+        {
+          "vietnamese": "Hóa đơn cần được thanh toán trong vòng 30 ngày.",
+          "english": "The invoice is due within 30 days.",
+          "ipa": "",
+          "grammarNote": "Be due: đến hạn thanh toán.",
+          "alternatives": [
+            "Payment is due within thirty days."
+          ]
+        },
+        {
+          "vietnamese": "Chúng tôi vẫn chưa nhận được khoản thanh toán.",
+          "english": "We haven’t received the payment yet.",
+          "ipa": "",
+          "grammarNote": "Hiện tại hoàn thành phủ định với yet.",
+          "alternatives": [
+            "The payment hasn’t come through yet."
+          ]
+        },
+        {
+          "vietnamese": "Điều khoản thanh toán cần được xác nhận bằng văn bản.",
+          "english": "The payment terms need to be confirmed in writing.",
+          "ipa": "",
+          "grammarNote": "Need to be + quá khứ phân từ tạo câu bị động.",
+          "alternatives": [
+            "Please confirm the payment terms in writing."
+          ]
+        },
+        {
+          "vietnamese": "Đối thủ vừa ra mắt một sản phẩm tương tự.",
+          "english": "A competitor has just launched a similar product.",
+          "ipa": "",
+          "grammarNote": "Hiện tại hoàn thành với just cho sự việc vừa xảy ra.",
+          "alternatives": [
+            "One of our competitors just launched a similar product."
+          ]
+        },
+        {
+          "vietnamese": "Sản phẩm mới có thời hạn bảo hành hai năm.",
+          "english": "The new product comes with a two-year warranty.",
+          "ipa": "",
+          "grammarNote": "Come with: đi kèm với.",
+          "alternatives": [
+            "The new product includes a two-year warranty."
+          ]
+        },
+        {
+          "vietnamese": "Chúng tôi cần xử lý khiếu nại này trong hôm nay.",
+          "english": "We need to resolve this complaint today.",
+          "ipa": "",
+          "grammarNote": "Need to + V; resolve a complaint: giải quyết khiếu nại.",
+          "alternatives": [
+            "We need to address this complaint today."
+          ]
+        },
+        {
+          "vietnamese": "Khách hàng phản hồi tích cực về dịch vụ hậu mãi.",
+          "english": "The customer gave positive feedback on the after-sales service.",
+          "ipa": "",
+          "grammarNote": "Give feedback on: đưa ra phản hồi về.",
+          "alternatives": [
+            "The client responded well to the after-sales support."
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể xác nhận số lượng đặt hàng tối thiểu không?",
+          "english": "Could you confirm the minimum order quantity?",
+          "ipa": "",
+          "grammarNote": "Could you + V hỏi lịch sự; MOQ là số lượng đặt tối thiểu.",
+          "alternatives": [
+            "Can you confirm the MOQ?"
+          ]
+        },
+        {
+          "vietnamese": "Chúng ta cần phân bổ ngân sách cho từng kênh.",
+          "english": "We need to allocate the budget across the channels.",
+          "ipa": "",
+          "grammarNote": "Allocate something across: phân bổ giữa các hạng mục.",
+          "alternatives": [
+            "Let’s divide the budget among the channels."
+          ]
+        },
+        {
+          "vietnamese": "Dữ liệu này chưa phản ánh đầy đủ doanh số tháng.",
+          "english": "This data does not fully reflect monthly sales.",
+          "ipa": "",
+          "grammarNote": "Does not + V nguyên mẫu; fully là trạng từ.",
+          "alternatives": [
+            "These figures don’t show the full month’s sales."
+          ]
+        },
+        {
+          "vietnamese": "Tôi sẽ theo dõi tiến độ và cập nhật vào thứ Sáu.",
+          "english": "I’ll track the progress and send an update on Friday.",
+          "ipa": "",
+          "grammarNote": "Will + V diễn tả kế hoạch sẽ làm.",
+          "alternatives": [
+            "I’ll monitor progress and update you on Friday."
+          ]
+        },
+        {
+          "vietnamese": "Hãy báo cho tôi nếu có thay đổi về thời gian giao hàng.",
+          "english": "Please let me know if the delivery schedule changes.",
+          "ipa": "",
+          "grammarNote": "Mệnh đề if dùng hiện tại đơn dù nói về tương lai.",
+          "alternatives": [
+            "Let me know if the delivery timeline changes."
+          ]
+        },
+        {
+          "vietnamese": "Cuộc đàm phán vẫn đang tiếp diễn.",
+          "english": "The negotiations are still ongoing.",
+          "ipa": "",
+          "grammarNote": "Ongoing là tính từ chỉ việc vẫn đang diễn ra.",
+          "alternatives": [
+            "We’re still negotiating."
+          ]
+        },
+        {
+          "vietnamese": "Chúng tôi có thể đưa ra mức chiết khấu tốt hơn cho đơn hàng lớn.",
+          "english": "We can offer a better discount on a large order.",
+          "ipa": "",
+          "grammarNote": "Can + V diễn tả khả năng hoặc đề nghị.",
+          "alternatives": [
+            "We can provide a higher-volume discount."
+          ]
+        },
+        {
+          "vietnamese": "Đề xuất này có hiệu lực đến hết tháng.",
+          "english": "This offer is valid through the end of the month.",
+          "ipa": "",
+          "grammarNote": "Valid through + thời hạn: có hiệu lực đến hết.",
+          "alternatives": [
+            "This offer remains valid until month-end."
+          ]
+        },
+        {
+          "vietnamese": "Hãy xác nhận liệu khách hàng có chấp nhận điều khoản mới không.",
+          "english": "Please confirm whether the customer accepts the new terms.",
+          "ipa": "",
+          "grammarNote": "Whether mở đầu mệnh đề gián tiếp mang nghĩa “liệu rằng”.",
+          "alternatives": [
+            "Please check if the customer agrees to the revised terms."
+          ]
+        },
+        {
+          "vietnamese": "Báo cáo cho thấy doanh số vượt dự báo.",
+          "english": "The report shows that sales exceeded the forecast.",
+          "ipa": "",
+          "grammarNote": "Quá khứ đơn exceeded diễn tả kết quả đã xảy ra.",
+          "alternatives": [
+            "Sales came in above forecast, according to the report."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Travel English",
+      "level": "A2–B1",
+      "count": 50,
+      "items": [
+        {
+          "vietnamese": "Bạn có thể giới thiệu vài địa điểm không?",
+          "english": "Can you recommend some places?",
+          "ipa": "/kæn juː ˌrekəˈmend sʌm ˈpleɪsɪz/",
+          "grammarNote": "Recommend: giới thiệu hoặc đề xuất.",
+          "alternatives": [
+            "Can you suggest some places?"
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể chụp ảnh giúp tôi không?",
+          "english": "Can you take a picture of me?",
+          "ipa": "/kæn juː teɪk ə ˈpɪktʃər əv miː/",
+          "grammarNote": "Take a picture of someone: chụp ảnh ai đó.",
+          "alternatives": [
+            "Could you take a photo of me?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi muốn đặt một phòng.",
+          "english": "I'd like to book a room.",
+          "ipa": "/aɪd laɪk tə bʊk ə ruːm/",
+          "grammarNote": "I’d like to: cách nói mong muốn lịch sự.",
+          "alternatives": [
+            "I would like to book a room."
+          ]
+        },
+        {
+          "vietnamese": "Nhà ga gần nhất ở đâu?",
+          "english": "Where is the nearest train station?",
+          "ipa": "/wer ɪz ðə ˈnɪrəst treɪn ˈsteɪʃən/",
+          "grammarNote": "Nearest là dạng so sánh nhất của near.",
+          "alternatives": [
+            "Where's the nearest train station?"
+          ]
+        },
+        {
+          "vietnamese": "Mất bao lâu để đến đó?",
+          "english": "How long does it take to get there?",
+          "ipa": "/haʊ lɔːŋ dʌz ɪt teɪk tə ɡet ðer/",
+          "grammarNote": "How long does it take...? dùng để hỏi khoảng thời gian.",
+          "alternatives": []
+        },
+        {
+          "vietnamese": "Tôi muốn làm thủ tục cho chuyến bay này.",
+          "english": "I’d like to check in for this flight.",
+          "ipa": "",
+          "grammarNote": "Would like to + V dùng khi yêu cầu lịch sự.",
+          "alternatives": [
+            "I want to check in for this flight."
+          ]
+        },
+        {
+          "vietnamese": "Quầy làm thủ tục ở đâu?",
+          "english": "Where is the check-in counter?",
+          "ipa": "",
+          "grammarNote": "Where is...? dùng để hỏi vị trí.",
+          "alternatives": [
+            "Where can I check in?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi có thể mang hành lý này lên máy bay không?",
+          "english": "Can I bring this bag on board?",
+          "ipa": "",
+          "grammarNote": "Can I + V hỏi xin phép hoặc khả năng.",
+          "alternatives": [
+            "Is this bag allowed in the cabin?"
+          ]
+        },
+        {
+          "vietnamese": "Chuyến bay của tôi bị hoãn bao lâu?",
+          "english": "How long is my flight delayed?",
+          "ipa": "",
+          "grammarNote": "How long hỏi độ dài khoảng thời gian.",
+          "alternatives": [
+            "How long will the delay be?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi cần đổi sang chuyến bay sớm hơn.",
+          "english": "I need to change to an earlier flight.",
+          "ipa": "",
+          "grammarNote": "Earlier là dạng so sánh hơn của early.",
+          "alternatives": [
+            "Could I switch to an earlier flight?"
+          ]
+        },
+        {
+          "vietnamese": "Hành lý của tôi chưa xuất hiện.",
+          "english": "My luggage hasn’t arrived.",
+          "ipa": "",
+          "grammarNote": "Hiện tại hoàn thành phủ định cho việc chưa xảy ra đến hiện tại.",
+          "alternatives": [
+            "My bag hasn’t come out yet."
+          ]
+        },
+        {
+          "vietnamese": "Khách sạn cách sân bay bao xa?",
+          "english": "How far is the hotel from the airport?",
+          "ipa": "",
+          "grammarNote": "How far...? hỏi khoảng cách.",
+          "alternatives": [
+            "What’s the distance from the airport to the hotel?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi có thể nhận phòng sớm không?",
+          "english": "Could I check in early?",
+          "ipa": "",
+          "grammarNote": "Could I + V là yêu cầu lịch sự.",
+          "alternatives": [
+            "Is early check-in available?"
+          ]
+        },
+        {
+          "vietnamese": "Bữa sáng đã được tính trong giá phòng chưa?",
+          "english": "Is breakfast included in the room rate?",
+          "ipa": "",
+          "grammarNote": "Câu hỏi bị động với is + quá khứ phân từ.",
+          "alternatives": [
+            "Does the room rate include breakfast?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi muốn đặt thêm một đêm.",
+          "english": "I’d like to book one more night.",
+          "ipa": "",
+          "grammarNote": "One more + danh từ số ít: thêm một.",
+          "alternatives": [
+            "Can I extend my stay by one night?"
+          ]
+        },
+        {
+          "vietnamese": "Phòng của tôi nhìn ra biển.",
+          "english": "My room overlooks the sea.",
+          "ipa": "",
+          "grammarNote": "Hiện tại đơn diễn tả đặc điểm/vị trí.",
+          "alternatives": [
+            "My room has a sea view."
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể giữ hành lý giúp tôi đến chiều không?",
+          "english": "Could you store my luggage until this afternoon?",
+          "ipa": "",
+          "grammarNote": "Store luggage: giữ hành lý; until + thời điểm.",
+          "alternatives": [
+            "Can I leave my bags here until this afternoon?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi muốn gọi taxi đến nhà ga.",
+          "english": "I’d like to call a taxi to the station.",
+          "ipa": "",
+          "grammarNote": "Call a taxi: gọi taxi; to + đích đến.",
+          "alternatives": [
+            "Could you get me a taxi to the station?"
+          ]
+        },
+        {
+          "vietnamese": "Xe buýt này có dừng gần bảo tàng không?",
+          "english": "Does this bus stop near the museum?",
+          "ipa": "",
+          "grammarNote": "Câu hỏi hiện tại đơn dùng does + chủ ngữ + V.",
+          "alternatives": [
+            "Will this bus take me near the museum?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi nên xuống ở trạm nào?",
+          "english": "Which stop should I get off at?",
+          "ipa": "",
+          "grammarNote": "Get off: xuống xe; should + V hỏi lời khuyên.",
+          "alternatives": [
+            "Where should I get off?"
+          ]
+        },
+        {
+          "vietnamese": "Cho tôi xin một vé một chiều.",
+          "english": "One one-way ticket, please.",
+          "ipa": "",
+          "grammarNote": "One-way ticket: vé một chiều.",
+          "alternatives": [
+            "Could I have a single ticket, please?"
+          ]
+        },
+        {
+          "vietnamese": "Chuyến tàu tiếp theo khởi hành lúc mấy giờ?",
+          "english": "What time does the next train leave?",
+          "ipa": "",
+          "grammarNote": "Hiện tại đơn dùng cho lịch trình.",
+          "alternatives": [
+            "When is the next train?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi muốn một bàn cho hai người.",
+          "english": "I’d like a table for two.",
+          "ipa": "",
+          "grammarNote": "Would like + danh từ dùng để gọi món/yêu cầu.",
+          "alternatives": [
+            "A table for two, please."
+          ]
+        },
+        {
+          "vietnamese": "Món này có đậu phộng không?",
+          "english": "Does this dish contain peanuts?",
+          "ipa": "",
+          "grammarNote": "Contain + danh từ; câu hỏi hiện tại đơn dùng does.",
+          "alternatives": [
+            "Are there any peanuts in this dish?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi ăn chay, bạn có món nào phù hợp không?",
+          "english": "I’m vegetarian; do you have any suitable dishes?",
+          "ipa": "",
+          "grammarNote": "Any dùng trong câu hỏi; suitable nghĩa là phù hợp.",
+          "alternatives": [
+            "I don’t eat meat. What vegetarian options do you have?"
+          ]
+        },
+        {
+          "vietnamese": "Tính tiền giúp tôi nhé.",
+          "english": "Could we have the bill, please?",
+          "ipa": "",
+          "grammarNote": "Could we have...? là cách yêu cầu lịch sự.",
+          "alternatives": [
+            "Can I get the check, please?"
+          ]
+        },
+        {
+          "vietnamese": "Nhà vệ sinh gần nhất ở đâu?",
+          "english": "Where is the nearest restroom?",
+          "ipa": "",
+          "grammarNote": "Nearest là dạng so sánh nhất của near.",
+          "alternatives": [
+            "Where can I find the closest bathroom?"
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể chỉ đường đến phố cổ không?",
+          "english": "Could you give me directions to the old town?",
+          "ipa": "",
+          "grammarNote": "Give someone directions: chỉ đường cho ai.",
+          "alternatives": [
+            "How do I get to the old town?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi nghĩ mình đang đi sai hướng.",
+          "english": "I think I’m going the wrong way.",
+          "ipa": "",
+          "grammarNote": "Think + mệnh đề; the wrong way: sai hướng.",
+          "alternatives": [
+            "I think I’ve taken a wrong turn."
+          ]
+        },
+        {
+          "vietnamese": "Đi bộ đến đó mất bao lâu?",
+          "english": "How long does it take to walk there?",
+          "ipa": "",
+          "grammarNote": "How long does it take + to V hỏi thời gian cần thiết.",
+          "alternatives": [
+            "How far is it on foot?"
+          ]
+        },
+        {
+          "vietnamese": "Có thể đi bộ đến bãi biển từ đây không?",
+          "english": "Can we walk to the beach from here?",
+          "ipa": "",
+          "grammarNote": "Walk to + địa điểm; from here chỉ điểm xuất phát.",
+          "alternatives": [
+            "Is the beach within walking distance?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi muốn thuê xe đạp trong một ngày.",
+          "english": "I’d like to rent a bicycle for a day.",
+          "ipa": "",
+          "grammarNote": "Rent something for + khoảng thời gian.",
+          "alternatives": [
+            "Can I hire a bike for the day?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi cần trả xe trước sáu giờ.",
+          "english": "I need to return the car before six.",
+          "ipa": "",
+          "grammarNote": "Before + mốc thời gian: trước thời điểm đó.",
+          "alternatives": [
+            "The car has to be back by six."
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể chụp ảnh cho chúng tôi không?",
+          "english": "Could you take a photo of us?",
+          "ipa": "",
+          "grammarNote": "Take a photo of someone: chụp ảnh ai.",
+          "alternatives": [
+            "Would you mind taking a picture of us?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi muốn mua vài món quà lưu niệm.",
+          "english": "I’d like to buy a few souvenirs.",
+          "ipa": "",
+          "grammarNote": "A few + danh từ đếm được số nhiều.",
+          "alternatives": [
+            "I’m looking for some souvenirs."
+          ]
+        },
+        {
+          "vietnamese": "Cửa hàng này có miễn thuế không?",
+          "english": "Is this shop tax-free?",
+          "ipa": "",
+          "grammarNote": "Câu hỏi với be + tính từ.",
+          "alternatives": [
+            "Can I shop duty-free here?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi có thể đổi tiền ở đâu?",
+          "english": "Where can I exchange money?",
+          "ipa": "",
+          "grammarNote": "Can + chủ ngữ + V hỏi nơi có thể làm việc gì.",
+          "alternatives": [
+            "Where can I change some currency?"
+          ]
+        },
+        {
+          "vietnamese": "Tỷ giá hôm nay là bao nhiêu?",
+          "english": "What is today’s exchange rate?",
+          "ipa": "",
+          "grammarNote": "What is...? hỏi thông tin hoặc số liệu.",
+          "alternatives": [
+            "What’s the exchange rate today?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi bị thất lạc hộ chiếu.",
+          "english": "I’ve misplaced my passport.",
+          "ipa": "",
+          "grammarNote": "Hiện tại hoàn thành nhấn mạnh kết quả hiện tại.",
+          "alternatives": [
+            "I can’t find my passport."
+          ]
+        },
+        {
+          "vietnamese": "Tôi cần trình báo việc mất túi.",
+          "english": "I need to report a lost bag.",
+          "ipa": "",
+          "grammarNote": "Report + danh từ: trình báo/báo cáo sự việc.",
+          "alternatives": [
+            "I’d like to report my bag missing."
+          ]
+        },
+        {
+          "vietnamese": "Đại sứ quán gần nhất ở đâu?",
+          "english": "Where is the nearest embassy?",
+          "ipa": "",
+          "grammarNote": "Where is...? hỏi địa điểm; nearest là so sánh nhất.",
+          "alternatives": [
+            "How do I get to the closest embassy?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi có thể dùng Wi-Fi miễn phí không?",
+          "english": "Can I use the Wi-Fi for free?",
+          "ipa": "",
+          "grammarNote": "For free: miễn phí.",
+          "alternatives": [
+            "Is there free Wi-Fi I can use?"
+          ]
+        },
+        {
+          "vietnamese": "Mật khẩu Wi-Fi là gì?",
+          "english": "What is the Wi-Fi password?",
+          "ipa": "",
+          "grammarNote": "What is...? dùng để hỏi thông tin.",
+          "alternatives": [
+            "Could you tell me the Wi-Fi password?"
+          ]
+        },
+        {
+          "vietnamese": "Thời tiết ngày mai có nắng không?",
+          "english": "Will it be sunny tomorrow?",
+          "ipa": "",
+          "grammarNote": "Will + chủ ngữ + be...? hỏi về thời tiết tương lai.",
+          "alternatives": [
+            "Is it going to be sunny tomorrow?"
+          ]
+        },
+        {
+          "vietnamese": "Chúng tôi cần mang theo áo khoác không?",
+          "english": "Should we bring jackets?",
+          "ipa": "",
+          "grammarNote": "Should + V hỏi lời khuyên nên làm gì.",
+          "alternatives": [
+            "Do we need to pack a jacket?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi bị dị ứng với hải sản.",
+          "english": "I’m allergic to seafood.",
+          "ipa": "",
+          "grammarNote": "Be allergic to + danh từ: dị ứng với.",
+          "alternatives": [
+            "I have a seafood allergy."
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể gọi giúp tôi bác sĩ không?",
+          "english": "Could you call a doctor for me?",
+          "ipa": "",
+          "grammarNote": "Could you + V yêu cầu lịch sự; for me: giúp cho tôi.",
+          "alternatives": [
+            "Can you get a doctor, please?"
+          ]
+        },
+        {
+          "vietnamese": "Tôi cần thêm một chiếc gối.",
+          "english": "I need an extra pillow.",
+          "ipa": "",
+          "grammarNote": "Extra + danh từ: thêm/một cái bổ sung.",
+          "alternatives": [
+            "Could I have another pillow?"
+          ]
+        },
+        {
+          "vietnamese": "Chúng tôi trả phòng vào sáng mai.",
+          "english": "We’re checking out tomorrow morning.",
+          "ipa": "",
+          "grammarNote": "Hiện tại tiếp diễn diễn tả kế hoạch đã sắp xếp.",
+          "alternatives": [
+            "We’ll check out tomorrow morning."
+          ]
+        },
+        {
+          "vietnamese": "Bạn có thể gọi xe đến cổng số ba không?",
+          "english": "Could you arrange a car to gate three?",
+          "ipa": "",
+          "grammarNote": "Arrange + danh từ: sắp xếp phương tiện.",
+          "alternatives": [
+            "Can you book us a ride to gate three?"
+          ]
+        }
+      ]
+    }
+  ]
+}
+

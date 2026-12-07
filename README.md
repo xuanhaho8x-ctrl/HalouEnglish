@@ -4,7 +4,7 @@ A responsive, standalone English learning web app. The full sentence bank is emb
 
 ## Sentence bank
 
-The app includes 201 learning sentences across 4 courses. The separate `HaLou-English-data.json` file contains Vietnamese prompts, English answers, IPA where available, grammar notes, and accepted alternatives.
+The app includes 1,000 learning sentences across 4 courses: Daily English (300), Yoga English (200), Business English (300), and Travel English (200). The separate `HaLou-English-data.json` file contains Vietnamese prompts, English answers, IPA where available, grammar notes, and accepted alternatives.
 
 ## Publish with GitHub Pages
 
